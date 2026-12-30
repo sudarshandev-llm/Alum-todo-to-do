@@ -24,10 +24,6 @@ Not yet implemented.
 
 No runnable code is present in this repository yet.
 
-## What I Learned
-
-_To be added by Sudarshan Hadmode._
-
 ## Credits
 
 Created by Sudarshan Hadmode.
